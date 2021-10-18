@@ -1,6 +1,6 @@
 Bạn có thể khởi động ứng dụng trên các hệ điều hành khác nhau như Windows, MacOS hay nhà Linux. Ở đây mình đang sử dụng MacOS nên mình sẽ hướng dẫn chi tiết hơn (tương tự vậy với Linux) còn bạn sử dụng Windows thì có thể sử dụng Docker để triển khai (Update Windows 10 có WSL2 dễ dàng triển khai ứng dụng rồi)
 
-### 1. Sử dụng Macos (hay Linux)
+### 1. Khởi động ứng dụng - sử dụng Macos (hay Linux)
 
 Phiên bản NodeJS phải là 12.x.x. Các bạn có thể tham khảo cấu hình mình đang sử dụng
 
@@ -32,4 +32,38 @@ $ meteor npm install
 5. Khởi động ứng dụng thôi
 ```sh
 meteor
+```
+
+### 2. Khởi động ứng dụng - sử dụng Docker
+
+1. Tương tự các bước 1, 2, 3, 4 ở mục 1
+2. Build ứng dụng 
+```sh
+$ meteor build --directory /tmp/build
+```
+3. Copy Dockerfile
+```sh
+$ cp .docker/Dockerfile /tmp/build
+```
+4. Di chuyển vào thư mục đã build và thực hiện build Docker Image
+```sh
+$ cd /tmp/build/
+$ docker build -t rocketchat .
+```
+5. Khởi động Image bằng Docker-compose
+```sh
+$ cd ${Your_path_repo_Rocket_chat}/Rocket.Chat
+$ vim docker-compose.yml
+
+> Đổi tên
+services:
+  rocketchat:
+    image: registry.rocket.chat/rocketchat/rocket.chat:latest
+> Thành
+services:
+  rocketchat:
+    image: rocketchat
+> Lưu lại nhe ":wq"
+
+$ docker-compose up
 ```
