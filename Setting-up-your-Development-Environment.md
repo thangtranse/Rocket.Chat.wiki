@@ -88,3 +88,14 @@ $ meteor npm --version
 $ meteor node --version
 v12.22.1
 ```
+
+## Các lỗi mình hay gặp và cách xử lý
+
+1. Lỗi thư viện khi khởi động ứng dụng:
+
+> Đọc xem lỗi thư viện là gì thường nó sẽ hướng dẫn bạn cách xử lý luôn (hãy làm theo)
+
+> 1. Xóa thư mục "node_modules"
+> 2. Xóa thư mục ".meteor/local"
+> 3. Xóa file "package-lock.json"
+> 4. Cài lại thư viện "meteor npm i"
