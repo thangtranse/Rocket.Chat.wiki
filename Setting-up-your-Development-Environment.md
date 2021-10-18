@@ -1,1 +1,35 @@
-Hướng dẫn khơi động ứng dụng
+Bạn có thể khởi động ứng dụng trên các hệ điều hành khác nhau như Windows, MacOS hay nhà Linux. Ở đây mình đang sử dụng MacOS nên mình sẽ hướng dẫn chi tiết hơn (tương tự vậy với Linux) còn bạn sử dụng Windows thì có thể sử dụng Docker để triển khai (Update Windows 10 có WSL2 dễ dàng triển khai ứng dụng rồi)
+
+### 1. Sử dụng Macos (hay Linux)
+
+Phiên bản NodeJS phải là 12.x.x. Các bạn có thể tham khảo cấu hình mình đang sử dụng
+
+```sh
+$ node --version
+v12.22.7
+$ npm --version
+6.14.15
+$ node-gyp --version
+v8.2.0
+$ python --version
+Python 2.7.16
+$ meteor --version
+Meteor 2.4
+```
+
+1. Cài đặt NodeJS (tất nhiên rồi). Các bạn tham khảo cài đặt [ở đây](https://nodejs.org/en/download/releases/)
+2. Cài MeteorJS (do thằng Rocket.chat này viết bằng framework MeteorJS). Các bạn tham khảo cài đặt [ở đây](https://www.meteor.com/developers/install)
+3. Clone repo về:
+
+```sh
+git clone https://github.com/thangtranse/Rocket.Chat.git
+```
+4. Di chuyển vào thư mục vừa Clone và cài đặt thư viện
+```sh
+$ cd Rocket.Chat
+$ meteor npm install
+```
+5. Khởi động ứng dụng thôi
+```sh
+meteor
+```
