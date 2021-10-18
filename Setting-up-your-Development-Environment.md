@@ -91,11 +91,21 @@ v12.22.1
 
 ## Các lỗi mình hay gặp và cách xử lý
 
-1. Lỗi thư viện khi khởi động ứng dụng:
+### 1. Lỗi thư viện khi khởi động ứng dụng:
 
-> Đọc xem lỗi thư viện là gì thường nó sẽ hướng dẫn bạn cách xử lý luôn (hãy làm theo)
+Đọc xem lỗi thư viện là gì thường nó sẽ hướng dẫn bạn cách xử lý luôn (hãy làm theo)
 
-> 1. Xóa thư mục "node_modules"
-> 2. Xóa thư mục ".meteor/local"
-> 3. Xóa file "package-lock.json"
-> 4. Cài lại thư viện "meteor npm i"
+1. Xóa thư mục "node_modules"
+2. Xóa thư mục ".meteor/local"
+3. Xóa file "package-lock.json"
+4. Cài lại thư viện "meteor npm i"
+
+### 2. Lỗi thư viện Sharp
+
+Bạn nên kiểm tra lại phiên bản Python máy của mình hoặc cài lại, nếu máy bạn sử dụng **brew** hãy sử dụng cấu trúc bên dưới, Ubuntu thì **apt** thôi
+
+```sh
+brew install pkg-config cairo pango libpng jpeg giflib librsvg
+```
+
+Cài xong thực hiện lại bước 1 nhé
