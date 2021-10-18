@@ -1,21 +1,9 @@
 Bạn có thể khởi động ứng dụng trên các hệ điều hành khác nhau như Windows, MacOS hay nhà Linux. Ở đây mình đang sử dụng MacOS nên mình sẽ hướng dẫn chi tiết hơn (tương tự vậy với Linux) còn bạn sử dụng Windows thì có thể sử dụng Docker để triển khai (Update Windows 10 có WSL2 dễ dàng triển khai ứng dụng rồi)
 
+## Khởi động ứng dụng
 ### 1. Macos (hay Linux)
 
-Phiên bản NodeJS phải là 12.x.x. Các bạn có thể tham khảo cấu hình mình đang sử dụng
-
-```sh
-$ node --version
-v12.22.7
-$ npm --version
-6.14.15
-$ node-gyp --version
-v8.2.0
-$ python --version
-Python 2.7.16
-$ meteor --version
-Meteor 2.4
-```
+Phiên bản NodeJS phải là 12.x.x. Các bạn tham khảo cấu hình của mình [ở đây](#go-config-mine)
 
 1. Cài đặt NodeJS (tất nhiên rồi). Các bạn tham khảo cài đặt [ở đây](https://nodejs.org/en/download/releases/)
 2. Cài MeteorJS (do thằng Rocket.chat này viết bằng framework MeteorJS). Các bạn tham khảo cài đặt [ở đây](https://www.meteor.com/developers/install)
@@ -73,4 +61,30 @@ $ docker-compose up
 ```sh
 $ cd ${Your_path_repo_Rocket_chat}/Rocket.Chat
 $ docker-compose up
+```
+
+## <a name="go-config-mine"></a> Cấu hình mình đang sử dụng
+
+Bạn tham khảo cấu hình mình đang sử dụng nhé
+
+```sh
+$ node --version
+v12.22.7
+$ npm --version
+6.14.15
+$ node-gyp --version
+v8.2.0
+$ python --version
+Python 2.7.16
+$ meteor --version
+Meteor 2.4
+```
+
+Cấu hình MeteorJS
+
+```sh
+$ meteor npm --version
+6.14.12
+$ meteor node --version
+v12.22.1
 ```
