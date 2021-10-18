@@ -10,5 +10,5 @@ Nếu bạn cần hỗ trợ hay giao lưu hãy liên hệ với tôi...
 
 ### 2. Cấu trúc Wiki:
 
-1. Home: Lời mở đầu
-2. Setting up your Development Environment: Hướng dẫn cấu hình và khởi động Project
+1. **Home:** Lời mở đầu
+2. **Setting up your Development Environment:** Hướng dẫn cấu hình và khởi động Project
